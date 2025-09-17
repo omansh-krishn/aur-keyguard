@@ -1,16 +1,16 @@
 # Maintainer: Adrian Baumgart <adrian at abmgrt dot dev>
 
 pkgname=keyguard
-pkgver=20250530
+pkgver=20250915
 pkgrel=1
 pkgdesc="Alternative client for the Bitwarden platform, created to provide the best user experience possible."
 arch=('x86_64')
 url='https://github.com/AChep/keyguard-app.git'
 license=('custom')
 depends=()
-makedepends=('jdk17-openjdk' 'dpkg')
+makedepends=('jdk21-openjdk' 'dpkg')
 source=("https://github.com/AChep/keyguard-app/archive/refs/tags/r${pkgver}.tar.gz")
-sha256sums=('215c891e6f66d92fd253c78fcc376f9a788db723371750fbbbddd14c031701b4')
+sha256sums=('9868860251f2c40f11d7167f7452f151a3cfe201a43ef94e053ff9271c1cb0fa')
 options=('!strip' '!debug')
 
 
@@ -23,7 +23,7 @@ build() {
     echo -e "\nbuildkonfig.flavor=release" >> "${_codesource}/gradle.properties"    
 
     _current_java_version="$(archlinux-java get)"
-    sudo archlinux-java set java-17-openjdk
+    sudo archlinux-java set java-21-openjdk
 
     # build .deb file
     ./gradlew :desktopApp:packageDeb

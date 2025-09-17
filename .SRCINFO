@@ -1,15 +1,15 @@
 pkgbase = keyguard
 	pkgdesc = Alternative client for the Bitwarden platform, created to provide the best user experience possible.
-	pkgver = 20250530
+	pkgver = 20250915
 	pkgrel = 1
 	url = https://github.com/AChep/keyguard-app.git
 	arch = x86_64
 	license = custom
-	makedepends = jdk17-openjdk
+	makedepends = jdk21-openjdk
 	makedepends = dpkg
 	options = !strip
 	options = !debug
-	source = https://github.com/AChep/keyguard-app/archive/refs/tags/r20250530.tar.gz
-	sha256sums = 215c891e6f66d92fd253c78fcc376f9a788db723371750fbbbddd14c031701b4
+	source = https://github.com/AChep/keyguard-app/archive/refs/tags/r20250915.tar.gz
+	sha256sums = 9868860251f2c40f11d7167f7452f151a3cfe201a43ef94e053ff9271c1cb0fa
 
 pkgname = keyguard
